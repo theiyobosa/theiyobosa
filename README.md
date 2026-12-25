@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Iyobosa Evbayowieru
 
-<!--
-**theiyobosa/theiyobosa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Senior AI Developer with over five years of experience building production AI systems, machine learning solutions and backend infrastructure.
 
-Here are some ideas to get you started:
+## Selected engineering work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **ONEngine** — Built AI-powered operational systems and automation supporting 16+ facility management companies and a service provider platform with 55,000+ providers.
+- **Darey.io** — Led AI engineering initiatives, including automated project assessment and learning analytics used by thousands of students.
+- **Earlier work** — Developed natural language processing and machine learning solutions across different industries.
+
+## Current interests
+
+- Agentic AI systems and evaluation
+- Small language models, fine-tuning and tool calling
+- Distributed systems and AI infrastructure
+- Open-source AI tools and datasets
+
+## Beyond engineering
+
+I share AI research and developments through [The AI Place](https://www.theaiplace.org).
+
+[Portfolio](https://www.theaiplace.org/iyobosa#portfolio-main) | [LinkedIn](https://www.linkedin.com/in/iyobosae)
